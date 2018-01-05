@@ -205,7 +205,7 @@ First, make sure you have a clone of this repository in your local computer. To 
 
 `git clone https://github.com/guisehn/websimula.git && cd websimula`
 
-It will download the project on a folder called `websimula` and then open it in your terminal.
+It will download the project in a folder called `websimula` and then open it in your terminal.
 
 Once you're inside the project folder, run:
 

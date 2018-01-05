@@ -217,11 +217,13 @@ git remote add dokku dokku@[ip_address]:[app_name]
 
 Then, run `git push dokku master` to push the web application code to the server.
 
-When the command finishes successfully, run the following commands, now **inside your VPS**:
+When the command finishes successfully, run the following command, now **inside your VPS**:
 
 ```
 dokku run [app_name] rails db:schema:load
 ```
+
+This will generate the database structure for the application.
 
 #### f. Create environment variables
 

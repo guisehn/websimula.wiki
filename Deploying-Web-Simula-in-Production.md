@@ -195,7 +195,7 @@ dokku redis:create websimula-redis
 dokku redis:link websimula-redis websimula
 ```
 
-From now on, in the next commands that use Dokku, when you see `[app_name]`, replace with `websimula` (or with the name that you have set on the `dokku apps:create` command). 
+From now on, when you see `[app_name]` in the next commands that use Dokku, replace it with `websimula` (or with the name that you have used on the `dokku apps:create` command). 
 
 This will create an app called `websimula`, a Postgres database service called `websimula-database` and a Redis service called `websimula-redis`. It'll then link both services to your app.
 

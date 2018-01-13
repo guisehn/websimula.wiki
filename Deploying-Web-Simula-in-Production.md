@@ -277,6 +277,11 @@ Now, create an environment variable called `POSTMARK_KEY` with this value.
 - If you're using Heroku, run: `heroku config:set POSTMARK_KEY=[postmark_key]` (replace the values)
 - If you're using Dokku on your own server, run: `dokku config:set [app_name] POSTMARK_KEY=[postmark_key]` (replace the values)
 
+Also, create an environment variable called `EMAIL_FROM_ADDRESS` with the e-mail address that will appear as the sender of the emails.
+
+- If you're using Heroku, run: `heroku config:set EMAIL_FROM_ADDRESS=[email_address]` (replace the values)
+- If you're using Dokku on your own server, run: `dokku config:set [app_name] EMAIL_FROM_ADDRESS=[email_address]` (replace the values)
+
 ## 3. Setting up error tracking
 
 Web Simula uses [Sentry](https://sentry.io/) for error tracking on the back-end and front-end. It will log and report to you when runtime errors occur in the server and also when JavaScript errors happen on the browser of someone accessing the website.
